@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#07170d">
+  <meta name="description" content="Leafly is a modern Discord bot built to help your community grow.">
+  <title>Leafly — Grow your community</title>
+  <link rel="icon" href="assets/leafly-logo.webp" type="image/webp">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="snowfall" aria-hidden="true"></div>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="nav-wrap">
+    <nav class="nav container">
+      <a class="brand" href="index.html"><img src="assets/leafly-logo.webp" alt=""><span>leafly</span></a>
+      <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+      <div class="nav-links">
+        <a class="active" href="index.html">Home</a>
+        <a href="commands.html">Commands</a>
+        <a href="privacy-policy.html">Privacy</a>
+        <a href="terms-of-service.html">Terms</a>
+        <a class="button button-small button-outline" data-support href="#">Support Discord <span>↗</span></a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="home-hero container">
+      <div class="hero-copy">
+        <h1>Make your<br>server <span>better.</span></h1>
+        <p>Everything your Discord community needs, brought together in one simple bot.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" data-invite href="#">Add to Discord <span>↗</span></a>
+          <a class="button button-ghost" href="commands.html">View commands <span>→</span></a>
+        </div>
+      </div>
+      
+    </section>
+
+    <section class="home-features container">
+      <h2>Built to keep things <span>simple.</span></h2>
+      <div class="home-feature-grid">
+        <article class="home-feature"><span class="feature-number">01</span><h3>Moderation</h3><p>Keep your server organized and your community safe.</p></article>
+        <article class="home-feature"><span class="feature-number">02</span><h3>Server tools</h3><p>Useful information and everyday tools, all in one place.</p></article>
+        <article class="home-feature"><span class="feature-number">03</span><h3>Easy commands</h3><p>Simple slash commands that are easy for everyone to use.</p></article>
+      </div>
+    </section>
+
+    <section class="home-bottom container">
+      <h2>Give your server<br><span>a little more.</span></h2>
+      <a class="button button-primary" data-invite href="#">Invite Leafly <span>↗</span></a>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <a class="brand" href="index.html"><img src="assets/leafly-logo.webp" alt=""><span>leafly</span></a>
+      <div class="footer-links"><a href="commands.html">Commands</a><a href="privacy-policy.html">Privacy Policy</a><a href="terms-of-service.html">Terms of Service</a><a data-support href="#">Support</a></div>
+      <small>© <span id="year"></span> Leafly. All rights reserved.</small>
+    </div>
+  </footer>
+  <script src="config.js"></script><script src="script.js"></script>
+</body>
+</html>
