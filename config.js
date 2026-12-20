@@ -1,5 +1,5 @@
 // Replace these values with your real Discord links before publishing.
 window.LEAFLY_CONFIG = {
-  inviteUrl: "https://discord.com/oauth2/authorize?client_id=YOUR_BOT_CLIENT_ID&permissions=0&scope=bot%20applications.commands",
+  inviteUrl: "https://discord.com/oauth2/authorize?client_id=1583335591414861837",
   supportUrl: "https://discord.gg/GW6AkbJTSh"
 };
