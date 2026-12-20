@@ -1,32 +1,91 @@
+
 <!DOCTYPE html>
-<html lang="en"><head>
-<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#07170d">
-<title>Commands — Leafly</title><link rel="icon" href="assets/leafly-logo.webp" type="image/webp"><link rel="stylesheet" href="styles.css"></head>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#07170d">
+<title>Commands — Leafly</title>
+<link rel="icon" href="assets/leafly-logo.webp" type="image/webp">
+<link rel="stylesheet" href="styles.css">
+</head>
 <body>
-  <div class="snowfall" aria-hidden="true"></div><header class="nav-wrap"><nav class="nav container">
-<a class="brand" href="index.html"><img src="assets/leafly-logo.webp" alt=""><span>leafly</span></a><button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
-<div class="nav-links"><a href="index.html">Home</a><a class="active" href="commands.html">Commands</a><a href="privacy-policy.html">Privacy</a><a href="terms-of-service.html">Terms</a><a class="button button-small button-outline" data-support href="#">Support Discord <span>↗</span></a></div>
-</nav></header>
+<div class="snowfall" aria-hidden="true"></div>
+
+<header class="nav-wrap">
+<nav class="nav container">
+<a class="brand" href="index.html">
+<img src="assets/leafly-logo.webp" alt="">
+<span>leafly</span>
+</a>
+<button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+<div class="nav-links">
+<a href="index.html">Home</a>
+<a class="active" href="commands.html">Commands</a>
+<a href="privacy-policy.html">Privacy</a>
+<a href="terms-of-service.html">Terms</a>
+<a class="button button-small button-outline" data-support href="#">Support Discord <span>↗</span></a>
+</div>
+</nav>
+</header>
+
 <main class="subpage container">
-  <div class="section-kicker">LEAFLY GUIDE</div><h1 class="page-title">Commands<span>.</span></h1>
-  <p class="page-lead">A quick look at what Leafly can do. Use the search or category filters to find a command.</p>
-  <div class="command-tools"><input id="command-search" type="search" placeholder="Search commands..." aria-label="Search commands"><div class="filters" id="filters"><button class="filter active" data-filter="all">All</button><button class="filter" data-filter="Moderation">Moderation</button><button class="filter" data-filter="Information">Information</button><button class="filter" data-filter="Utility">Utility</button></div></div>
-  <div class="command-grid" id="command-grid">
-    <article class="command-card" data-category="Moderation" data-name="ban"><div><span class="command-category">MODERATION</span><h3>/ban</h3><p>Ban a member from your server.</p></div><span class="command-arrow">↗</span></article>
-    <article class="command-card" data-category="Moderation" data-name="unban"><div><span class="command-category">MODERATION</span><h3>/unban</h3><p>Remove a user's ban from the server.</p></div><span class="command-arrow">↗</span></article>
-    <article class="command-card" data-category="Moderation" data-name="kick"><div><span class="command-category">MODERATION</span><h3>/kick</h3><p>Remove a member from your server.</p></div><span class="command-arrow">↗</span></article>
-    <article class="command-card" data-category="Moderation" data-name="lock"><div><span class="command-category">MODERATION</span><h3>/lock</h3><p>Lock the current channel.</p></div><span class="command-arrow">↗</span></article>
-    <article class="command-card" data-category="Moderation" data-name="unlock"><div><span class="command-category">MODERATION</span><h3>/unlock</h3><p>Reopen a locked channel.</p></div><span class="command-arrow">↗</span></article>
-    <article class="command-card" data-category="Information" data-name="userinfo"><div><span class="command-category">INFORMATION</span><h3>/userinfo</h3><p>View details about a Discord user.</p></div><span class="command-arrow">↗</span></article>
-    <article class="command-card" data-category="Information" data-name="serverinfo"><div><span class="command-category">INFORMATION</span><h3>/serverinfo</h3><p>View information about this server.</p></div><span class="command-arrow">↗</span></article>
-    <article class="command-card" data-category="Information" data-name="roleinfo"><div><span class="command-category">INFORMATION</span><h3>/roleinfo</h3><p>View details about a server role.</p></div><span class="command-arrow">↗</span></article>
-    <article class="command-card" data-category="Information" data-name="channelinfo"><div><span class="command-category">INFORMATION</span><h3>/channelinfo</h3><p>View details about a channel.</p></div><span class="command-arrow">↗</span></article>
-    <article class="command-card" data-category="Utility" data-name="avatar"><div><span class="command-category">UTILITY</span><h3>/avatar</h3><p>View a user's Discord avatar.</p></div><span class="command-arrow">↗</span></article>
-    <article class="command-card" data-category="Utility" data-name="banner"><div><span class="command-category">UTILITY</span><h3>/banner</h3><p>View a user's Discord banner.</p></div><span class="command-arrow">↗</span></article>
-    <article class="command-card" data-category="Utility" data-name="ping"><div><span class="command-category">UTILITY</span><h3>/ping</h3><p>Check Leafly's response latency.</p></div><span class="command-arrow">↗</span></article>
-  </div>
-  <p class="empty-state" id="empty-state" hidden>No commands match your search.</p>
-  <p class="notice">Command availability may vary depending on your bot setup. Update this list to match the commands enabled in your version of Leafly.</p>
+<div class="section-kicker">LEAFLY GUIDE</div>
+<h1 class="page-title">Commands<span>.</span></h1>
+<p class="page-lead">A quick look at what Leafly can do. Use the search or category filters to find a command.</p>
+
+<div class="command-tools">
+<input id="command-search" type="search" placeholder="Search commands..." aria-label="Search commands">
+<div class="filters" id="filters">
+<button class="filter active" data-filter="all">All</button>
+<button class="filter" data-filter="Moderation">Moderation</button>
+<button class="filter" data-filter="Information">Information</button>
+<button class="filter" data-filter="Utility">Utility</button>
+<button class="filter" data-filter="Fun">Fun</button>
+</div>
+</div>
+
+<div class="command-grid" id="command-grid">
+<article class="command-card" data-category="Moderation" data-name="ban"><div><span class="command-category">MODERATION</span><h3>/ban</h3><p>Ban a member from your server.</p></div><span class="command-arrow">↗</span></article>
+<article class="command-card" data-category="Moderation" data-name="unban"><div><span class="command-category">MODERATION</span><h3>/unban</h3><p>Remove a user's ban from the server.</p></div><span class="command-arrow">↗</span></article>
+<article class="command-card" data-category="Moderation" data-name="kick"><div><span class="command-category">MODERATION</span><h3>/kick</h3><p>Remove a member from your server.</p></div><span class="command-arrow">↗</span></article>
+<article class="command-card" data-category="Moderation" data-name="lock"><div><span class="command-category">MODERATION</span><h3>/lock</h3><p>Lock the current channel.</p></div><span class="command-arrow">↗</span></article>
+<article class="command-card" data-category="Moderation" data-name="unlock"><div><span class="command-category">MODERATION</span><h3>/unlock</h3><p>Reopen a locked channel.</p></div><span class="command-arrow">↗</span></article>
+
+<article class="command-card" data-category="Information" data-name="userinfo"><div><span class="command-category">INFORMATION</span><h3>/userinfo</h3><p>View details about a Discord user.</p></div><span class="command-arrow">↗</span></article>
+<article class="command-card" data-category="Information" data-name="serverinfo"><div><span class="command-category">INFORMATION</span><h3>/serverinfo</h3><p>View information about this server.</p></div><span class="command-arrow">↗</span></article>
+<article class="command-card" data-category="Information" data-name="roleinfo"><div><span class="command-category">INFORMATION</span><h3>/roleinfo</h3><p>View details about a server role.</p></div><span class="command-arrow">↗</span></article>
+<article class="command-card" data-category="Information" data-name="channelinfo"><div><span class="command-category">INFORMATION</span><h3>/channelinfo</h3><p>View details about a channel.</p></div><span class="command-arrow">↗</span></article>
+
+<article class="command-card" data-category="Utility" data-name="avatar"><div><span class="command-category">UTILITY</span><h3>/avatar</h3><p>View a user's Discord avatar.</p></div><span class="command-arrow">↗</span></article>
+<article class="command-card" data-category="Utility" data-name="banner"><div><span class="command-category">UTILITY</span><h3>/banner</h3><p>View a user's Discord banner.</p></div><span class="command-arrow">↗</span></article>
+<article class="command-card" data-category="Utility" data-name="ping"><div><span class="command-category">UTILITY</span><h3>/ping</h3><p>Check Leafly's response latency.</p></div><span class="command-arrow">↗</span></article>
+
+<article class="command-card" data-category="Fun" data-name="8ball"><div><span class="command-category">FUN</span><h3>/8ball</h3><p>Ask a question and receive a random answer.</p></div><span class="command-arrow">↗</span></article>
+<article class="command-card" data-category="Fun" data-name="dice"><div><span class="command-category">FUN</span><h3>/dice</h3><p>Roll a dice with customizable sides.</p></div><span class="command-arrow">↗</span></article>
+<article class="command-card" data-category="Fun" data-name="joke"><div><span class="command-category">FUN</span><h3>/joke</h3><p>Get a random joke.</p></div><span class="command-arrow">↗</span></article>
+<article class="command-card" data-category="Fun" data-name="meme"><div><span class="command-category">FUN</span><h3>/meme</h3><p>Get a random meme to share with your server.</p></div><span class="command-arrow">↗</span></article>
+<article class="command-card" data-category="Fun" data-name="coinflip"><div><span class="command-category">FUN</span><h3>/coinflip</h3><p>Flip a coin and see whether it lands heads or tails.</p></div><span class="command-arrow">↗</span></article>
+</div>
+
+<p class="empty-state" id="empty-state" hidden>No commands match your search.</p>
+<p class="notice">Command availability may vary depending on your bot setup. Update this list to match the commands enabled in your version of Leafly.</p>
 </main>
-<footer class="footer"><div class="container footer-inner"><a class="brand" href="index.html"><img src="assets/leafly-logo.webp" alt=""><span>leafly</span></a><p>Made for communities that grow together.</p><div class="footer-links"><a href="privacy-policy.html">Privacy Policy</a><a href="terms-of-service.html">Terms of Service</a><a data-support href="#">Support</a></div><small>© <span id="year"></span> Leafly. All rights reserved.</small></div></footer>
-<script src="config.js"></script><script src="script.js"></script></body></html>
+
+<footer class="footer">
+<div class="container footer-inner">
+<a class="brand" href="index.html"><img src="assets/leafly-logo.webp" alt=""><span>leafly</span></a>
+<p>Made for communities that grow together.</p>
+<div class="footer-links">
+<a href="privacy-policy.html">Privacy Policy</a>
+<a href="terms-of-service.html">Terms of Service</a>
+<a data-support href="#">Support</a>
+</div>
+<small>© <span id="year"></span> Leafly. All rights reserved.</small>
+</div>
+</footer>
+
+<script src="config.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
