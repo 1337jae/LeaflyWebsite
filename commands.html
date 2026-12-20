@@ -42,6 +42,7 @@
 <button class="filter" data-filter="Information">Information</button>
 <button class="filter" data-filter="Utility">Utility</button>
 <button class="filter" data-filter="Fun">Fun</button>
+<button class="filter" data-filter="Roblox">Roblox</button>
 </div>
 </div>
 
@@ -52,6 +53,12 @@
 <article class="command-card" data-category="Moderation" data-name="lock"><div><span class="command-category">MODERATION</span><h3>/lock</h3><p>Lock the current channel.</p></div><span class="command-arrow">↗</span></article>
 <article class="command-card" data-category="Moderation" data-name="unlock"><div><span class="command-category">MODERATION</span><h3>/unlock</h3><p>Reopen a locked channel.</p></div><span class="command-arrow">↗</span></article>
 <article class="command-card" data-category="Moderation" data-name="purge"><div><span class="command-category">MODERATION</span><h3>/purge</h3><p>Bulk delete up to 300 messages from a channel.</p></div><span class="command-arrow">↗</span></article>
+<article class="command-card" data-category="Moderation" data-name="timeout"><div><span class="command-category">MODERATION</span><h3>/timeout</h3><p>Temporarily timeout a member.</p></div><span class="command-arrow">↗</span></article>
+<article class="command-card" data-category="Moderation" data-name="untimeout"><div><span class="command-category">MODERATION</span><h3>/untimeout</h3><p>Remove a member's timeout.</p></div><span class="command-arrow">↗</span></article>
+<article class="command-card" data-category="Moderation" data-name="warn"><div><span class="command-category">MODERATION</span><h3>/warn</h3><p>Issue a warning to a member.</p></div><span class="command-arrow">↗</span></article>
+<article class="command-card" data-category="Moderation" data-name="warnings"><div><span class="command-category">MODERATION</span><h3>/warnings</h3><p>View a member's warnings.</p></div><span class="command-arrow">↗</span></article>
+<article class="command-card" data-category="Moderation" data-name="clearwarnings"><div><span class="command-category">MODERATION</span><h3>/clearwarnings</h3><p>Clear a member's warnings.</p></div><span class="command-arrow">↗</span></article>
+<article class="command-card" data-category="Moderation" data-name="slowmode"><div><span class="command-category">MODERATION</span><h3>/slowmode</h3><p>Set or remove channel slowmode.</p></div><span class="command-arrow">↗</span></article>
 
 <article class="command-card" data-category="Information" data-name="userinfo"><div><span class="command-category">INFORMATION</span><h3>/userinfo</h3><p>View details about a Discord user.</p></div><span class="command-arrow">↗</span></article>
 <article class="command-card" data-category="Information" data-name="serverinfo"><div><span class="command-category">INFORMATION</span><h3>/serverinfo</h3><p>View information about this server.</p></div><span class="command-arrow">↗</span></article>
@@ -61,13 +68,23 @@
 <article class="command-card" data-category="Utility" data-name="avatar"><div><span class="command-category">UTILITY</span><h3>/avatar</h3><p>View a user's Discord avatar.</p></div><span class="command-arrow">↗</span></article>
 <article class="command-card" data-category="Utility" data-name="banner"><div><span class="command-category">UTILITY</span><h3>/banner</h3><p>View a user's Discord banner.</p></div><span class="command-arrow">↗</span></article>
 <article class="command-card" data-category="Utility" data-name="ping"><div><span class="command-category">UTILITY</span><h3>/ping</h3><p>Check Leafly's response latency.</p></div><span class="command-arrow">↗</span></article>
-<article class="command-card" data-category="Utility" data-name="help"><div><span class="command-category">UTILITY</span><h3>/help</h3><p>View all available Leafly commands and explore command categories.</p></div><span class="command-arrow">↗</span></article>
+<article class="command-card" data-category="Utility" data-name="help"><div><span class="command-category">UTILITY</span><h3>/help</h3><p>View all available Leafly commands.</p></div><span class="command-arrow">↗</span></article>
+<article class="command-card" data-category="Utility" data-name="poll"><div><span class="command-category">UTILITY</span><h3>/poll</h3><p>Create a poll for your server members.</p></div><span class="command-arrow">↗</span></article>
+<article class="command-card" data-category="Utility" data-name="embed"><div><span class="command-category">UTILITY</span><h3>/embed</h3><p>Create a custom embed message.</p></div><span class="command-arrow">↗</span></article>
+<article class="command-card" data-category="Utility" data-name="nick"><div><span class="command-category">UTILITY</span><h3>/nick</h3><p>Change a member's server nickname.</p></div><span class="command-arrow">↗</span></article>
+<article class="command-card" data-category="Utility" data-name="say"><div><span class="command-category">UTILITY</span><h3>/say</h3><p>Make Leafly send a message.</p></div><span class="command-arrow">↗</span></article>
+<article class="command-card" data-category="Utility" data-name="translate"><div><span class="command-category">UTILITY</span><h3>/translate</h3><p>Translate text into another language.</p></div><span class="command-arrow">↗</span></article>
 
 <article class="command-card" data-category="Fun" data-name="8ball"><div><span class="command-category">FUN</span><h3>/8ball</h3><p>Ask a question and receive a random answer.</p></div><span class="command-arrow">↗</span></article>
 <article class="command-card" data-category="Fun" data-name="dice"><div><span class="command-category">FUN</span><h3>/dice</h3><p>Roll a dice with customizable sides.</p></div><span class="command-arrow">↗</span></article>
 <article class="command-card" data-category="Fun" data-name="joke"><div><span class="command-category">FUN</span><h3>/joke</h3><p>Get a random joke.</p></div><span class="command-arrow">↗</span></article>
 <article class="command-card" data-category="Fun" data-name="meme"><div><span class="command-category">FUN</span><h3>/meme</h3><p>Get a random meme to share with your server.</p></div><span class="command-arrow">↗</span></article>
 <article class="command-card" data-category="Fun" data-name="coinflip"><div><span class="command-category">FUN</span><h3>/coinflip</h3><p>Flip a coin and see whether it lands heads or tails.</p></div><span class="command-arrow">↗</span></article>
+
+<article class="command-card" data-category="Roblox" data-name="robloxuser"><div><span class="command-category">ROBLOX</span><h3>/robloxuser</h3><p>Look up a Roblox user and view their profile details.</p></div><span class="command-arrow">↗</span></article>
+<article class="command-card" data-category="Roblox" data-name="robloxgame"><div><span class="command-category">ROBLOX</span><h3>/robloxgame</h3><p>View Roblox game information, stats, and creator details.</p></div><span class="command-arrow">↗</span></article>
+<article class="command-card" data-category="Roblox" data-name="robloxgroup"><div><span class="command-category">ROBLOX</span><h3>/robloxgroup</h3><p>Look up a Roblox group and view its details.</p></div><span class="command-arrow">↗</span></article>
+<article class="command-card" data-category="Roblox" data-name="robloxavatar"><div><span class="command-category">ROBLOX</span><h3>/robloxavatar</h3><p>View a Roblox user's avatar and equipped items.</p></div><span class="command-arrow">↗</span></article>
 </div>
 
 <p class="empty-state" id="empty-state" hidden>No commands match your search.</p>
